@@ -12,9 +12,13 @@ Odgovor: Po stepenu ozbiljnosti, odnosno, stepenu prijetnje kriminalnih radnji. 
 
 Po čemu razlikujete osobe?
 
-Odgovor: 
+Odgovor: Osobe razlikujemo po imenu, prezimenu, jmbg, izgledu(slici), datumu rodjenja.
 
 Da li samo uposlenici administracije za obradu kriminalnih rekorda imaju mogućnost dodavanja i brisanja kriminalih rekorda i da li oni imaju neko zvanje?
 
+Odgovor: Imaju i nije bitno zvanje.
+
 Šta sadrži kriminalni rekord osim imena i prezimena osobe koja je vlasnik tog rekorda?
+
+Odgovor: Sadrzi sve informacije o osobi.
 
